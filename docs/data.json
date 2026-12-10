@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "station": "Richmond Hill, ON",
- "updated": "2026-12-09T21:30:27Z",
- "epoch": 1796851827,
- "today_cad": 1405,
+ "updated": "2026-12-10T00:15:25Z",
+ "epoch": 1796861725,
+ "today_cad": 1406,
  "pred": [
-  1405,
-  1405,
-  1405,
-  1405,
-  1405
+  1406,
+  1406,
+  1406,
+  1406,
+  1406
  ],
  "window_lo": 1376,
  "window_hi": 1531,
@@ -42,12 +42,12 @@
   1409,
   1393,
   1407,
-  1404
+  1405
  ],
  "best": {
   "id": "esso-16th-ave-3010",
   "label": "ESSO 16TH AVE",
-  "price": 1405,
+  "price": 1406,
   "offset": -97,
   "save": 110,
   "n": 1,
@@ -65,7 +65,7 @@
    "label": "ESSO 16TH AVE",
    "city": "Markham",
    "role": "favourite",
-   "price": 1405,
+   "price": 1406,
    "offset": -97,
    "n": 1,
    "seen": "2026-07-28"
@@ -75,7 +75,7 @@
    "label": "ESSO BEAVERCRK",
    "city": "Richmond Hill",
    "role": "favourite",
-   "price": 1415,
+   "price": 1416,
    "offset": -87,
    "n": 1,
    "seen": "2026-07-27"
@@ -85,7 +85,7 @@
    "label": "SHELL HWY7",
    "city": "Richmond Hill",
    "role": "tracked",
-   "price": 1425,
+   "price": 1426,
    "offset": -77,
    "n": 1,
    "seen": "2026-07-27"
@@ -95,7 +95,7 @@
    "label": "SHELL HWY7 MKM",
    "city": "Markham",
    "role": "tracked",
-   "price": 1435,
+   "price": 1436,
    "offset": -66,
    "n": 1,
    "seen": "2026-07-27"
@@ -105,7 +105,7 @@
    "label": "SHELL LESLIE",
    "city": "Richmond Hill",
    "role": "favourite",
-   "price": 1445,
+   "price": 1446,
    "offset": -56,
    "n": 1,
    "seen": "2026-07-27"
@@ -115,7 +115,7 @@
    "label": "PETROCAN HWY7",
    "city": "Markham",
    "role": "tracked",
-   "price": 1455,
+   "price": 1456,
    "offset": -46,
    "n": 1,
    "seen": "2026-07-27"
@@ -236,11 +236,11 @@
   "days_of_history": 199,
   "observed_days": 73,
   "margin_cad_l": 0.2044,
-  "wholesale_cad_l": 0.9369,
-  "target_cad_l": 1.5013,
-  "rbob_usd_gal": 2.4909,
+  "wholesale_cad_l": 0.9382,
+  "target_cad_l": 1.502,
+  "rbob_usd_gal": 2.4944,
   "usd_cad": 1.4238,
-  "benchmark_cad_l": 1.5012,
+  "benchmark_cad_l": 1.502,
   "station_shift_cad_l": -0.0965,
   "stations_priced": 17
  },
