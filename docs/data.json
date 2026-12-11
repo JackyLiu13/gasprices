@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "station": "Richmond Hill, ON",
- "updated": "2026-12-11T10:29:04Z",
- "epoch": 1796984944,
+ "updated": "2026-12-11T10:30:27Z",
+ "epoch": 1796985027,
  "today_cad": 1391,
  "pred": [
   1391,
@@ -236,11 +236,11 @@
   "days_of_history": 201,
   "observed_days": 74,
   "margin_cad_l": 0.202,
-  "wholesale_cad_l": 0.9109,
-  "target_cad_l": 1.4875,
-  "rbob_usd_gal": 2.4102,
+  "wholesale_cad_l": 0.9106,
+  "target_cad_l": 1.4873,
+  "rbob_usd_gal": 2.4093,
   "usd_cad": 1.4307,
-  "benchmark_cad_l": 1.4873,
+  "benchmark_cad_l": 1.4871,
   "station_shift_cad_l": -0.0965,
   "stations_priced": 17
  },
