@@ -1,12 +1,12 @@
 {
  "schema": 2,
  "station": "Richmond Hill, ON",
- "updated": "2026-12-18T21:30:27Z",
- "epoch": 1797629427,
+ "updated": "2026-12-18T23:47:40Z",
+ "epoch": 1797637660,
  "today_cad": 1391,
  "pred": [
   1392,
-  1392,
+  1393,
   1393,
   1393,
   1393
@@ -42,7 +42,7 @@
   1353,
   1365,
   1377,
-  1390
+  1391
  ],
  "best": {
   "id": "esso-16th-ave-3010",
@@ -236,11 +236,11 @@
   "days_of_history": 208,
   "observed_days": 75,
   "margin_cad_l": 0.1974,
-  "wholesale_cad_l": 0.9387,
-  "target_cad_l": 1.4894,
-  "rbob_usd_gal": 2.4613,
+  "wholesale_cad_l": 0.9398,
+  "target_cad_l": 1.49,
+  "rbob_usd_gal": 2.4641,
   "usd_cad": 1.4437,
-  "benchmark_cad_l": 1.4871,
+  "benchmark_cad_l": 1.4877,
   "station_shift_cad_l": -0.0965,
   "stations_priced": 17
  },
