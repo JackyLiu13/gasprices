@@ -1,8 +1,8 @@
 {
  "schema": 2,
  "station": "Richmond Hill, ON",
- "updated": "2027-01-01T21:30:27Z",
- "epoch": 1798839027,
+ "updated": "2027-01-02T01:24:52Z",
+ "epoch": 1798853092,
  "today_cad": 1400,
  "pred": [
   1400,
